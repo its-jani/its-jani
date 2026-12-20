@@ -1,4 +1,4 @@
-# Hi 👋, I'm SHAIK JANI BASHA
+# Hi 👋, I'm SHAIK JANI BASHA 
 ### Software & CloudOps Engineer
 <img align="right" src="./coding-gif.webp" width="200" alt="Coding animation" />
 <p align="left">
